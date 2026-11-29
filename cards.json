@@ -50,13 +50,14 @@
         "last_online": "2026-11-18 20:21:23"
     },
     "TK16E93F1D5885E2E77E2CE25D": {
-        "status": "unused",
+        "status": "running",
         "type": "TK",
         "duration_mins": 1440,
-        "expire": "",
-        "bind_mac": "",
+        "expire": "2026-11-30 16:43",
+        "bind_mac": "220258961651247",
         "unbind_count": 0,
-        "remain_time": 0
+        "remain_time": 0,
+        "last_online": "2026-11-29 16:43:44"
     },
     "TKD46AF7A05B13AB47BB60DE94": {
         "status": "unused",
