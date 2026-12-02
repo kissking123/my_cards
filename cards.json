@@ -100,11 +100,11 @@
         "status": "running",
         "type": "TK",
         "duration_mins": 1440,
-        "expire": "2026-12-02 18:37",
-        "bind_mac": "",
+        "expire": "2026-12-03 17:38",
+        "bind_mac": "49319242727609",
         "unbind_count": 0,
         "remain_time": 0,
-        "last_online": "2026-12-01 17:50:33"
+        "last_online": "2026-12-02 17:38:06"
     },
     "TK5520C89BC5C5B9EF379D65B8": {
         "status": "running",
