@@ -144,5 +144,14 @@
         "unbind_count": 0,
         "remain_time": 0,
         "last_online": "2026-11-29 15:05:43"
+    },
+    "123": {
+        "status": "unused",
+        "type": "自定义",
+        "duration_mins": 52034400,
+        "expire": "",
+        "bind_mac": "",
+        "unbind_count": 0,
+        "remain_time": 0
     }
 }
