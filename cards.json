@@ -1,12 +1,12 @@
 {
     "KissKing": {
-        "status": "running",
+        "status": "banned",
         "type": "YJ",
         "duration_mins": 0,
         "expire": "2099-12-31 23:59",
         "bind_mac": "49319242727609",
         "unbind_count": 0,
-        "remain_time": 0,
+        "remain_time": 38434865,
         "last_online": "2026-12-04 02:53:31"
     },
     "yh专属": {
