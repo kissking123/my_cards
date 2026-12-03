@@ -126,15 +126,6 @@
         "remain_time": 1438,
         "last_online": "2026-12-01 10:55:49"
     },
-    "TKF3FF0860EEAACF2531967BC7": {
-        "status": "unused",
-        "type": "TK",
-        "duration_mins": 1440,
-        "expire": "",
-        "bind_mac": "",
-        "unbind_count": 0,
-        "remain_time": 0
-    },
     "TKA44A304CB367788589E80C49": {
         "status": "running",
         "type": "TK",
