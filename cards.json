@@ -136,16 +136,6 @@
         "remain_time": 0,
         "last_online": "2026-11-29 15:05:43"
     },
-    "123": {
-        "status": "running",
-        "type": "自定义",
-        "duration_mins": 52034400,
-        "expire": "2125-11-10 03:03",
-        "bind_mac": "49319242727609",
-        "unbind_count": 0,
-        "remain_time": 0,
-        "last_online": "2026-12-04 14:21:35"
-    },
     "KK01102933C5D254B1CEE2B3E8": {
         "status": "unused",
         "type": "自定义",
