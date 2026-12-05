@@ -74,8 +74,8 @@
         "type": "TK",
         "duration_mins": 1440,
         "expire": "2027-01-03 16:04",
-        "bind_mac": "49319242727609",
-        "unbind_count": 0,
+        "bind_mac": "",
+        "unbind_count": 1,
         "remain_time": 43257,
         "last_online": "2026-12-04 15:07:32"
     },
